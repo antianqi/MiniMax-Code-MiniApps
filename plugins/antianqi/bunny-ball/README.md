@@ -1,6 +1,8 @@
 # Bunny Ball
 
-*A desktop floating ball that mirrors your current Bunny session: drag it anywhere,
+*An extended form of Bunny: Bunny already saves a lot of attention, and the ball makes
+it more flexible — something you can open anytime, anywhere, and the one entry point to
+it. A desktop floating ball that mirrors your current Bunny session: drag it anywhere,
 click it to open a chat window whose messages sync both ways with that session.*
 
 English | [简体中文](README.zh-CN.md)
@@ -12,9 +14,11 @@ Plugin ID: `bunny-ball` · Category: `Productivity`
 
 ## What it does
 
-- **A ball that lives on the desktop.** A frameless, transparent, always-on-top
-  window with a bunny avatar. Drag it anywhere, it snaps to the screen edge, and
-  its position is remembered across restarts.
+- **One entry point to Bunny, openable anywhere.** Bunny Ball is an extended form
+  of Bunny: Bunny already saves a lot of attention, and the ball makes it more
+  flexible — a frameless, transparent, always-on-top window with a bunny avatar that
+  stays within reach wherever you are. Drag it anywhere, it snaps to the screen edge,
+  and its position is remembered across restarts.
 - **Click it and it opens a chat window.** The window shows the same conversation
   as the Bunny session it is attached to.
 - **Two-way sync.** A message you type in the ball is delivered to the target
